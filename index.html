@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Il mio primo sito</title>
+
+    <link rel="stylesheet" href="stile.css">
+
+</head>
+<body>
+    <header>
+        <h1>Benvenuto nel mio sito</h1>
+        <p>Un piccolo progetto di programmazione web</p>
+    </header>
+
+    <section id="interazione">
+        <h2>Interazioni</h2>
+        <button id="btnColore">Cambia colore sfondo</button>
+        <button id="btnColoreTitolo">Cambia colore titolo</button>
+        <br><br>
+        <input type="text" id="nomeUtente" placeholder="Scrivi il tuo nome">
+        <button id="btnSaluto">Saluta!</button>
+        <p id="saluto"></p>
+    </section>
+
+    <section id="portfolio">
+    <h2>Il mio portfolio</h2>
+    <div class="progetti">
+       <div class="progetto">
+    <h3>Progetto 1</h3>
+    <p>Descrizione breve del progetto.</p>
+    <a href="https://esempio.com" target="_blank">Visita il progetto</a>
+</div>
+       <div class="progetto">
+    <h3>Progetto 2</h3>
+    <p>Descrizione breve del progetto.</p>
+    <a href="https://esempio2.com" target="_blank">Visita il progetto</a>
+</div>
+        <div class="progetto">
+    <h3>Progetto 3</h3>
+    <p>Descrizione breve del progetto.</p>
+    <a href="https://esempio3.com" target="_blank">Visita il progetto</a>
+</div>
+    </div>
+</section>
+
+<section id="contatto">
+    <h2>Contattami</h2>
+    <form id="formContatto">
+        <input type="text" id="nomeContatto" placeholder="Il tuo nome" required><br><br>
+        <input type="email" id="emailContatto" placeholder="La tua email" required><br><br>
+        <textarea id="messaggioContatto" placeholder="Scrivi il messaggio" required></textarea><br><br>
+        <button type="submit">Invia</button>
+        <p id="conferma"></p>
+    </form>
+</section>
+
+    <footer>
+        <p>Creato da me 💻</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <nav>
+    <a href="#interazione">Interazioni</a> |
+    <a href="#portfolio">Portfolio</a> |
+    <a href="#contatto">Contattami</a>
+</nav>
+
+</body>
+</html>
